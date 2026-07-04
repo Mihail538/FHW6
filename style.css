@@ -1,0 +1,30 @@
+header{
+display: flex;
+font-family: "Roboto", sans-serif;
+justify-content: space-between;
+}
+main{
+display: flex;
+}
+nav{
+display: flex;
+gap: 30px;
+}
+button{
+font-size: 40px;
+background-color: green;
+border-radius: 10px;
+color: white;
+}
+h1{
+display: flex;
+font-family: "Archivo Black", sans-serif;
+font-size: 60px;
+}
+h4{
+display: flex;
+font-family: "DM Sans", sans-serif;
+font-size: 30px;
+}
+
+
