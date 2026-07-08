@@ -2,22 +2,26 @@ header{
 display: flex;
 font-family: "Roboto", sans-serif;
 justify-content: space-between;
+padding: 35px 50px;
+align-items: center;
 }
 main{
-display: flex;
+
 }
 nav{
 display: flex;
 gap: 30px;
+
 }
 button{
-font-size: 40px;
+font-size: 20px;
 background-color: green;
 border-radius: 10px;
 color: white;
+padding: 12px 21px;
 }
 h1{
-display: flex;
+
 font-family: "Archivo Black", sans-serif;
 font-size: 60px;
 }
@@ -26,5 +30,27 @@ display: flex;
 font-family: "DM Sans", sans-serif;
 font-size: 30px;
 }
-
-
+.container{
+max-width:1200px;
+margin: 0 auto;
+}
+.hero{
+display: flex;
+background: #f5f5f5;
+border-radius: 10px;
+padding: 90px 50px 40px;
+}
+.planet{
+color: green;
+display: inline;
+font-size: inherit;
+}
+nav a{
+font-size: 25px;
+}
+.logo{
+width: 200px;
+}
+.login{
+width: 116px;
+}
